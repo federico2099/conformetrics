@@ -1,0 +1,4 @@
+name,ok,error,formula,n_atoms,n_crest,n_rdkit,recovery_rate,matched_pairs,unmatched_crest,unmatched_rdkit,mean_matched_rmsd,max_matched_rmsd,energy_mae_kcalmol,energy_rmse_kcalmol,energy_max_kcalmol,pearson_r,spearman_r,top1_same,top3_same,population_recovered,population_kl,population_mae,metadata
+mol_001,True,,C12H12N2,26.0,2.0,2.0,1.0,2,0,0,0.029315034309886648,0.034050987829246426,0.030701417268445108,0.04341836068511062,0.061402834536890216,1.0,0.9999999999999999,True,,1.0,0.0009672654563681396,0.018836505482892285,{'class': 'aromatic'}
+mol_002,True,,C12H12N2,26.0,2.0,2.0,1.0,2,0,0,0.029315034309886648,0.034050987829246426,0.030701417268445108,0.04341836068511062,0.061402834536890216,1.0,0.9999999999999999,True,,1.0,0.0009672654563681396,0.018836505482892285,{'class': 'aromatic'}
+mol_bad,False,FileNotFoundError: [Errno 2] No such file or directory: 'does_not_exist.xyz',,,,,,0,0,0,,,,,,,,,,,,,{}

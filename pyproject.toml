@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conformetrics"
+version = "0.1.0"
+description = "Compare conformational ensembles produced by RDKit and CREST."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Fede Hernandez", email = "f.hernandez@qmul.ac.uk" }]
+license = { text = "MIT" }
+keywords = ["chemistry", "conformers", "rdkit", "crest", "rmsd", "boltzmann"]
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.9",
+    "matplotlib>=3.6",
+    "pandas>=1.5",
+    "networkx>=3.0",
+    "rdkit>=2023.3.1",
+]
+
+[project.optional-dependencies]
+notebook = ["jupyter", "ipykernel", "py3Dmol"]
+dev = ["pytest>=7", "pytest-cov", "ruff"]
+
+[project.scripts]
+conformetrics = "conformetrics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["conformetrics*"]
+
+[tool.setuptools.package-data]
+conformetrics = ["reporting/templates/*.html"]

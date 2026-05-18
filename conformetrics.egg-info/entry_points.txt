@@ -1,0 +1,2 @@
+[console_scripts]
+conformetrics = conformetrics.cli:main

@@ -1,0 +1,116 @@
+{
+  "crest": {
+    "n_conformers": 2,
+    "formula": "C12H12N2",
+    "energies_hartree": [
+      -37.57797943,
+      -37.57683583
+    ],
+    "rel_energies_kcalmol": [
+      0.0,
+      0.7176198345368903
+    ],
+    "boltzmann_populations": [
+      0.7705118222006407,
+      0.22948817779935926
+    ]
+  },
+  "rdkit": {
+    "n_conformers": 2,
+    "formula": "C12H12N2",
+    "energies_hartree": [
+      -6.495519459822741e-06,
+      0.0010392528351443235
+    ],
+    "rel_energies_kcalmol": [
+      0.0,
+      0.656217
+    ],
+    "boltzmann_populations": [
+      0.7516753167177485,
+      0.24832468328225155
+    ]
+  },
+  "settings": {
+    "temperature_K": 298.15,
+    "rmsd_threshold_A": 1.0
+  },
+  "matchings": {
+    "best": {
+      "pairs": [
+        [
+          0,
+          0,
+          0.024579080790526866
+        ],
+        [
+          1,
+          1,
+          0.034050987829246426
+        ]
+      ],
+      "unmatched_crest": [],
+      "unmatched_rdkit": [],
+      "extra": {}
+    },
+    "hungarian": {
+      "pairs": [
+        [
+          0,
+          0,
+          0.024579080790526866
+        ],
+        [
+          1,
+          1,
+          0.034050987829246426
+        ]
+      ],
+      "unmatched_crest": [],
+      "unmatched_rdkit": [],
+      "extra": {}
+    },
+    "cluster": {
+      "pairs": [
+        [
+          0,
+          0,
+          0.024579080790526866
+        ]
+      ],
+      "unmatched_crest": [],
+      "unmatched_rdkit": [],
+      "extra": {
+        "n_clusters_a": 1,
+        "n_clusters_b": 1,
+        "labels_a": [
+          0,
+          0
+        ],
+        "labels_b": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "energy_stats": {
+    "n": 2,
+    "mae": 0.030701417268445108,
+    "rmse": 0.04341836068511062,
+    "max_error": 0.061402834536890216,
+    "mean_signed_error": -0.030701417268445108,
+    "pearson_r": 1.0,
+    "spearman_r": 0.9999999999999999
+  },
+  "rmsd_matrix": [
+    [
+      0.024579080790526866,
+      0.32813881778172677
+    ],
+    [
+      0.33403642228895225,
+      0.034050987829246426
+    ]
+  ]
+}
